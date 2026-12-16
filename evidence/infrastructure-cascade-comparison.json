@@ -1,0 +1,3127 @@
+{
+  "id": "2b17b81db778",
+  "assessment": {
+    "issues": [],
+    "seated": 80,
+    "total": 80,
+    "delay": 2400,
+    "moves": 2,
+    "valid": true,
+    "status": "Validated"
+  },
+  "pair": {
+    "disabled": {
+      "id": "0dbbc5e042ee",
+      "created": "2026-12-14T15:18:07.579855+00:00",
+      "scenario": "infrastructure-cascade",
+      "method": "tot",
+      "engine": "rules",
+      "model": null,
+      "seed": 31,
+      "staged": false,
+      "assessment": {
+        "issues": [],
+        "seated": 34,
+        "total": 80,
+        "delay": 0,
+        "moves": 1,
+        "valid": true,
+        "status": "Partial"
+      },
+      "beforeReview": {
+        "issues": [],
+        "seated": 34,
+        "total": 80,
+        "delay": 0,
+        "moves": 1,
+        "valid": true,
+        "status": "Partial"
+      },
+      "metrics": {
+        "steps": 7,
+        "modelCalls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "invalidReplies": 0,
+        "revisions": 0,
+        "toolCalls": 0,
+        "runtimeMs": 15.93,
+        "messages": 9,
+        "broadcasts": 1
+      },
+      "optimal": true,
+      "reference": {
+        "issues": [],
+        "seated": 34,
+        "total": 80,
+        "delay": 0,
+        "moves": 1,
+        "valid": true,
+        "status": "Partial"
+      },
+      "events": [
+        {
+          "seq": 1,
+          "minute": 580,
+          "kind": "start",
+          "agent": "campus",
+          "title": "Exam recovery run opened",
+          "detail": "Infrastructure cascade \u00b7 80 students affected.",
+          "to": null,
+          "data": {
+            "campus": {
+              "closed": [],
+              "routesDown": [],
+              "equipmentDown": [],
+              "staffDown": [],
+              "reservations": [],
+              "revision": 0,
+              "rooms": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "laterRoutes": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "equipmentReady": {},
+              "routeReady": {},
+              "commsDown": [],
+              "notificationCapacity": {
+                "600": null,
+                "630": null
+              },
+              "interventions": []
+            }
+          },
+          "elapsedMs": 2.23
+        },
+        {
+          "seq": 2,
+          "minute": 580,
+          "kind": "broadcast",
+          "agent": "campus",
+          "title": "Lab uplinks lost",
+          "detail": "Both north-campus exam labs lost their network uplinks.",
+          "to": "all",
+          "data": {
+            "incident": {
+              "title": "Lab uplinks lost",
+              "detail": "Both north-campus exam labs lost their network uplinks.",
+              "kind": "equipment",
+              "targets": [
+                "BY",
+                "VX"
+              ]
+            },
+            "campus": {
+              "closed": [],
+              "routesDown": [],
+              "equipmentDown": [
+                "BY",
+                "VX"
+              ],
+              "staffDown": [],
+              "reservations": [],
+              "revision": 1,
+              "rooms": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "laterRoutes": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "equipmentReady": {},
+              "routeReady": {},
+              "commsDown": [],
+              "notificationCapacity": {
+                "600": null,
+                "630": null
+              },
+              "interventions": []
+            }
+          },
+          "elapsedMs": 3.23
+        },
+        {
+          "seq": 3,
+          "minute": 580,
+          "kind": "memory",
+          "agent": "coordinator",
+          "title": "Short-term state updated",
+          "detail": "Lab uplinks lost is retained for later decisions in this run.",
+          "to": null,
+          "data": {
+            "kind": "short-term",
+            "entry": {
+              "title": "Lab uplinks lost",
+              "targets": [
+                "BY",
+                "VX"
+              ],
+              "revision": 1
+            }
+          },
+          "elapsedMs": 3.24
+        },
+        {
+          "seq": 4,
+          "minute": 580,
+          "kind": "message",
+          "agent": "coordinator",
+          "title": "Check the academic timetable",
+          "detail": "Request approved sections and protected exam windows.",
+          "to": "registry",
+          "data": {},
+          "elapsedMs": 7.93
+        },
+        {
+          "seq": 5,
+          "minute": 580,
+          "kind": "message",
+          "agent": "registry",
+          "title": "Academic windows issued",
+          "detail": "CS420 until 10:30",
+          "to": "coordinator",
+          "data": {
+            "windows": {
+              "CS420": 630
+            }
+          },
+          "elapsedMs": 7.94
+        },
+        {
+          "seq": 6,
+          "minute": 580,
+          "kind": "message",
+          "agent": "infrastructure",
+          "title": "Lab readiness reconciled",
+          "detail": "BY offline; VX offline",
+          "to": "facilities",
+          "data": {},
+          "elapsedMs": 7.97
+        },
+        {
+          "seq": 7,
+          "minute": 580,
+          "kind": "message",
+          "agent": "mobility",
+          "title": "Transfer route status issued",
+          "detail": "South transfer operating on schedule.",
+          "to": "access",
+          "data": {},
+          "elapsedMs": 7.98
+        },
+        {
+          "seq": 8,
+          "minute": 580,
+          "kind": "message",
+          "agent": "communications",
+          "title": "Notification capacity issued",
+          "detail": "Primary student portal available.",
+          "to": "coordinator",
+          "data": {},
+          "elapsedMs": 7.98
+        },
+        {
+          "seq": 9,
+          "minute": 580,
+          "kind": "message",
+          "agent": "coordinator",
+          "title": "Request room offers",
+          "detail": "Check availability, usable equipment and capacity.",
+          "to": "facilities",
+          "data": {},
+          "elapsedMs": 8.7
+        },
+        {
+          "seq": 10,
+          "minute": 580,
+          "kind": "observation",
+          "agent": "facilities",
+          "title": "Room inventory updated",
+          "detail": "AT 160 seats, MR 140 seats, CD 70 seats, GR 60 seats, BY 48 seats, VX 32 seats, AN 40 seats, SA 96 seats, OL 40 seats, PH 55 seats",
+          "to": null,
+          "data": {
+            "rooms": [
+              {
+                "id": "AT",
+                "name": "Atlas Hall",
+                "capacity": 160,
+                "x": -8.5,
+                "z": -5.0,
+                "height": 3.7,
+                "width": 5.6,
+                "depth": 3.6,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "MR",
+                "name": "Meridian Centre",
+                "capacity": 140,
+                "x": 3.7,
+                "z": -5.3,
+                "height": 5.2,
+                "width": 5.9,
+                "depth": 3.5,
+                "equipment": "standard",
+                "floor": 2,
+                "zone": "North campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "CD",
+                "name": "Cedar Hall",
+                "capacity": 70,
+                "x": -8.4,
+                "z": 2.9,
+                "height": 2.9,
+                "width": 4.9,
+                "depth": 3.4,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "GR",
+                "name": "Grove Hall",
+                "capacity": 60,
+                "x": -1.2,
+                "z": 5.1,
+                "height": 2.6,
+                "width": 4.6,
+                "depth": 3.2,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "BY",
+                "name": "Byte Lab",
+                "capacity": 48,
+                "x": 6.7,
+                "z": 1.2,
+                "height": 3.4,
+                "width": 4.5,
+                "depth": 3.6,
+                "equipment": "computer",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": false,
+                "reservedAt": []
+              },
+              {
+                "id": "VX",
+                "name": "Vector Lab",
+                "capacity": 32,
+                "x": 7.4,
+                "z": 6.1,
+                "height": 2.4,
+                "width": 4.1,
+                "depth": 3.1,
+                "equipment": "computer",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": false,
+                "reservedAt": []
+              },
+              {
+                "id": "AN",
+                "name": "Annex Theatre",
+                "capacity": 40,
+                "x": -2.7,
+                "z": -4.9,
+                "height": 2.5,
+                "width": 3.4,
+                "depth": 3.1,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "SA",
+                "name": "South Atrium",
+                "capacity": 96,
+                "x": 14.1,
+                "z": -4.8,
+                "height": 4.0,
+                "width": 5.1,
+                "depth": 3.7,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "South campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "OL",
+                "name": "Orion Lab",
+                "capacity": 40,
+                "x": 13.4,
+                "z": 1.2,
+                "height": 3.1,
+                "width": 4.1,
+                "depth": 3.6,
+                "equipment": "computer",
+                "floor": 0,
+                "zone": "South campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "PH",
+                "name": "Pavilion Hall",
+                "capacity": 55,
+                "x": 14.2,
+                "z": 6.0,
+                "height": 2.8,
+                "width": 4.3,
+                "depth": 3.2,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "South campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              }
+            ]
+          },
+          "elapsedMs": 8.78
+        },
+        {
+          "seq": 11,
+          "minute": 580,
+          "kind": "message",
+          "agent": "facilities",
+          "title": "Room offers returned",
+          "detail": "AT 160 seats, MR 140 seats, CD 70 seats, GR 60 seats, BY 48 seats, VX 32 seats, AN 40 seats, SA 96 seats, OL 40 seats, PH 55 seats",
+          "to": "coordinator",
+          "data": {},
+          "elapsedMs": 8.78
+        },
+        {
+          "seq": 12,
+          "minute": 580,
+          "kind": "message",
+          "agent": "coordinator",
+          "title": "Request staffing coverage",
+          "detail": "Check available invigilators against simultaneous sittings.",
+          "to": "staffing",
+          "data": {},
+          "elapsedMs": 8.79
+        },
+        {
+          "seq": 13,
+          "minute": 580,
+          "kind": "observation",
+          "agent": "staffing",
+          "title": "Staff pool updated",
+          "detail": "6 invigilators available. Each started block of 40 students needs one.",
+          "to": null,
+          "data": {
+            "staff": [
+              "I01",
+              "I02",
+              "I03",
+              "I04",
+              "I05",
+              "I06"
+            ]
+          },
+          "elapsedMs": 8.79
+        },
+        {
+          "seq": 14,
+          "minute": 580,
+          "kind": "message",
+          "agent": "staffing",
+          "title": "Staffing capacity returned",
+          "detail": "6 invigilators available. Each started block of 40 students needs one.",
+          "to": "coordinator",
+          "data": {},
+          "elapsedMs": 8.79
+        },
+        {
+          "seq": 15,
+          "minute": 580,
+          "kind": "memory",
+          "agent": "coordinator",
+          "title": "Planning from current incident state",
+          "detail": "Candidate generation uses the stored closures and availability for this revision.",
+          "to": null,
+          "data": {
+            "kind": "short-term-read",
+            "entries": {
+              "equipment": {
+                "title": "Lab uplinks lost",
+                "targets": [
+                  "BY",
+                  "VX"
+                ],
+                "revision": 1
+              }
+            }
+          },
+          "elapsedMs": 9.42
+        },
+        {
+          "seq": 16,
+          "minute": 580,
+          "kind": "branch",
+          "agent": "coordinator",
+          "title": "Explore direct branch",
+          "detail": "46/80 seated \u00b7 0 student-min delay \u00b7 1 violations \u00b7 34/80 seated \u00b7 0 student-min delay \u00b7 0 violations",
+          "to": null,
+          "data": {
+            "family": "Direct",
+            "children": [
+              {
+                "plan": "CS420 \u2192 Byte Lab, 46 seats, 10:00, 2 staff",
+                "assessment": {
+                  "issues": [
+                    "Byte Lab lacks working equipment for CS420. [CC-01]"
+                  ],
+                  "seated": 46,
+                  "total": 80,
+                  "delay": 0,
+                  "moves": 0,
+                  "valid": false,
+                  "status": "Rejected"
+                }
+              },
+              {
+                "plan": "CS420 \u2192 Orion Lab, 34 seats, 10:00, 1 staff",
+                "assessment": {
+                  "issues": [],
+                  "seated": 34,
+                  "total": 80,
+                  "delay": 0,
+                  "moves": 1,
+                  "valid": true,
+                  "status": "Partial"
+                }
+              }
+            ]
+          },
+          "elapsedMs": 9.64
+        },
+        {
+          "seq": 17,
+          "minute": 580,
+          "kind": "branch",
+          "agent": "coordinator",
+          "title": "Explore split branch",
+          "detail": "80/80 seated \u00b7 0 student-min delay \u00b7 1 violations",
+          "to": null,
+          "data": {
+            "family": "Split",
+            "children": [
+              {
+                "plan": "CS420 \u2192 Byte Lab, 46 seats, 10:00, 2 staff \u2022 CS420 \u2192 Orion Lab, 34 seats, 10:00, 1 staff",
+                "assessment": {
+                  "issues": [
+                    "Byte Lab lacks working equipment for CS420. [CC-01]"
+                  ],
+                  "seated": 80,
+                  "total": 80,
+                  "delay": 0,
+                  "moves": 2,
+                  "valid": false,
+                  "status": "Rejected"
+                }
+              }
+            ]
+          },
+          "elapsedMs": 9.67
+        },
+        {
+          "seq": 18,
+          "minute": 580,
+          "kind": "branch",
+          "agent": "coordinator",
+          "title": "Explore delay branch",
+          "detail": "80/80 seated \u00b7 2400 student-min delay \u00b7 1 violations \u00b7 34/80 seated \u00b7 1020 student-min delay \u00b7 0 violations",
+          "to": null,
+          "data": {
+            "family": "Delay",
+            "children": [
+              {
+                "plan": "CS420 \u2192 Byte Lab, 46 seats, 10:30, 2 staff \u2022 CS420 \u2192 Orion Lab, 34 seats, 10:30, 1 staff",
+                "assessment": {
+                  "issues": [
+                    "Byte Lab lacks working equipment for CS420. [CC-01]"
+                  ],
+                  "seated": 80,
+                  "total": 80,
+                  "delay": 2400,
+                  "moves": 2,
+                  "valid": false,
+                  "status": "Rejected"
+                }
+              },
+              {
+                "plan": "CS420 \u2192 Orion Lab, 34 seats, 10:30, 1 staff",
+                "assessment": {
+                  "issues": [],
+                  "seated": 34,
+                  "total": 80,
+                  "delay": 1020,
+                  "moves": 1,
+                  "valid": true,
+                  "status": "Partial"
+                }
+              }
+            ]
+          },
+          "elapsedMs": 9.7
+        },
+        {
+          "seq": 19,
+          "minute": 580,
+          "kind": "branch",
+          "agent": "coordinator",
+          "title": "Explore hold branch",
+          "detail": "0/80 seated \u00b7 0 student-min delay \u00b7 0 violations",
+          "to": null,
+          "data": {
+            "family": "Hold",
+            "children": [
+              {
+                "plan": "Leave all affected sittings pending.",
+                "assessment": {
+                  "issues": [],
+                  "seated": 0,
+                  "total": 80,
+                  "delay": 0,
+                  "moves": 0,
+                  "valid": true,
+                  "status": "Partial"
+                }
+              }
+            ]
+          },
+          "elapsedMs": 9.72
+        },
+        {
+          "seq": 20,
+          "minute": 580,
+          "kind": "reasoning",
+          "agent": "coordinator",
+          "title": "Select strongest branch",
+          "detail": "CS420:OL/34/600/1staff",
+          "to": null,
+          "data": {
+            "options": [
+              "CS420:OL/34/600/1staff"
+            ],
+            "selected": 0
+          },
+          "elapsedMs": 9.73
+        },
+        {
+          "seq": 21,
+          "minute": 580,
+          "kind": "proposal",
+          "agent": "coordinator",
+          "title": "Provisional recovery proposed",
+          "detail": "CS420 \u2192 Orion Lab, 34 seats, 10:00, 1 staff",
+          "to": null,
+          "data": {
+            "plan": [
+              {
+                "cohort": "CS420",
+                "sections": [
+                  1
+                ],
+                "room": "OL",
+                "start": 600,
+                "students": 34,
+                "staff": [
+                  "I01"
+                ]
+              }
+            ],
+            "assessment": {
+              "issues": [],
+              "seated": 34,
+              "total": 80,
+              "delay": 0,
+              "moves": 1,
+              "valid": true,
+              "status": "Partial"
+            }
+          },
+          "elapsedMs": 9.75
+        },
+        {
+          "seq": 22,
+          "minute": 580,
+          "kind": "dispatch",
+          "agent": "communications",
+          "title": "Student notices queued",
+          "detail": "34 changed seats covered through Student portal. This is a simulated delivery.",
+          "to": null,
+          "data": {
+            "count": 34,
+            "channel": "Student portal",
+            "simulated": true,
+            "cohorts": [
+              "CS420"
+            ]
+          },
+          "elapsedMs": 11.04
+        },
+        {
+          "seq": 23,
+          "minute": 580,
+          "kind": "finish",
+          "agent": "campus",
+          "title": "Partial \u00b7 run ended",
+          "detail": "34 of 80 students seated. 46 require follow-up.",
+          "to": null,
+          "data": {
+            "plan": [
+              {
+                "cohort": "CS420",
+                "sections": [
+                  1
+                ],
+                "room": "OL",
+                "start": 600,
+                "students": 34,
+                "staff": [
+                  "I01"
+                ]
+              }
+            ],
+            "assessment": {
+              "issues": [],
+              "seated": 34,
+              "total": 80,
+              "delay": 0,
+              "moves": 1,
+              "valid": true,
+              "status": "Partial"
+            },
+            "campus": {
+              "closed": [],
+              "routesDown": [],
+              "equipmentDown": [
+                "BY",
+                "VX"
+              ],
+              "staffDown": [],
+              "reservations": [],
+              "revision": 1,
+              "rooms": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "laterRoutes": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "equipmentReady": {},
+              "routeReady": {},
+              "commsDown": [],
+              "notificationCapacity": {
+                "600": null,
+                "630": null
+              },
+              "interventions": []
+            },
+            "stop": "validator accepted proposal"
+          },
+          "elapsedMs": 11.41
+        }
+      ],
+      "campus": {
+        "closed": [],
+        "routesDown": [],
+        "equipmentDown": [
+          "BY",
+          "VX"
+        ],
+        "staffDown": [],
+        "reservations": [],
+        "revision": 1,
+        "rooms": {
+          "AT": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "west",
+              "AT"
+            ]
+          },
+          "MR": {
+            "minutes": 7,
+            "path": [
+              "gate",
+              "east",
+              "MR"
+            ]
+          },
+          "CD": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "west",
+              "CD"
+            ]
+          },
+          "GR": {
+            "minutes": 6,
+            "path": [
+              "gate",
+              "west",
+              "GR"
+            ]
+          },
+          "BY": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "east",
+              "BY"
+            ]
+          },
+          "VX": {
+            "minutes": 7,
+            "path": [
+              "gate",
+              "east",
+              "VX"
+            ]
+          },
+          "AN": {
+            "minutes": 6,
+            "path": [
+              "gate",
+              "west",
+              "AN"
+            ]
+          },
+          "SA": {
+            "minutes": 10,
+            "path": [
+              "gate",
+              "south",
+              "SA"
+            ]
+          },
+          "OL": {
+            "minutes": 8,
+            "path": [
+              "gate",
+              "south",
+              "OL"
+            ]
+          },
+          "PH": {
+            "minutes": 9,
+            "path": [
+              "gate",
+              "south",
+              "PH"
+            ]
+          }
+        },
+        "laterRoutes": {
+          "AT": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "west",
+              "AT"
+            ]
+          },
+          "MR": {
+            "minutes": 7,
+            "path": [
+              "gate",
+              "east",
+              "MR"
+            ]
+          },
+          "CD": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "west",
+              "CD"
+            ]
+          },
+          "GR": {
+            "minutes": 6,
+            "path": [
+              "gate",
+              "west",
+              "GR"
+            ]
+          },
+          "BY": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "east",
+              "BY"
+            ]
+          },
+          "VX": {
+            "minutes": 7,
+            "path": [
+              "gate",
+              "east",
+              "VX"
+            ]
+          },
+          "AN": {
+            "minutes": 6,
+            "path": [
+              "gate",
+              "west",
+              "AN"
+            ]
+          },
+          "SA": {
+            "minutes": 10,
+            "path": [
+              "gate",
+              "south",
+              "SA"
+            ]
+          },
+          "OL": {
+            "minutes": 8,
+            "path": [
+              "gate",
+              "south",
+              "OL"
+            ]
+          },
+          "PH": {
+            "minutes": 9,
+            "path": [
+              "gate",
+              "south",
+              "PH"
+            ]
+          }
+        },
+        "equipmentReady": {},
+        "routeReady": {},
+        "commsDown": [],
+        "notificationCapacity": {
+          "600": null,
+          "630": null
+        },
+        "interventions": []
+      },
+      "plan": [
+        {
+          "cohort": "CS420",
+          "sections": [
+            1
+          ],
+          "room": "OL",
+          "start": 600,
+          "students": 34,
+          "staff": [
+            "I01"
+          ]
+        }
+      ],
+      "decisionKey": [
+        [
+          "CS420",
+          [
+            1
+          ],
+          "OL",
+          600
+        ]
+      ],
+      "policies": [],
+      "retrieved": [],
+      "pendingStudents": 46,
+      "interventions": [],
+      "dispatch": {
+        "count": 34,
+        "channel": "Student portal",
+        "simulated": true,
+        "cohorts": [
+          "CS420"
+        ]
+      },
+      "support": false
+    },
+    "enabled": {
+      "id": "2b17b81db778",
+      "created": "2026-12-14T15:18:07.614451+00:00",
+      "scenario": "infrastructure-cascade",
+      "method": "tot",
+      "engine": "rules",
+      "model": null,
+      "seed": 31,
+      "staged": false,
+      "assessment": {
+        "issues": [],
+        "seated": 80,
+        "total": 80,
+        "delay": 2400,
+        "moves": 2,
+        "valid": true,
+        "status": "Validated"
+      },
+      "beforeReview": {
+        "issues": [],
+        "seated": 80,
+        "total": 80,
+        "delay": 2400,
+        "moves": 2,
+        "valid": true,
+        "status": "Validated"
+      },
+      "metrics": {
+        "steps": 6,
+        "modelCalls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "invalidReplies": 0,
+        "revisions": 0,
+        "toolCalls": 0,
+        "runtimeMs": 5.82,
+        "messages": 9,
+        "broadcasts": 1
+      },
+      "optimal": true,
+      "reference": {
+        "issues": [],
+        "seated": 80,
+        "total": 80,
+        "delay": 2400,
+        "moves": 2,
+        "valid": true,
+        "status": "Validated"
+      },
+      "events": [
+        {
+          "seq": 1,
+          "minute": 580,
+          "kind": "start",
+          "agent": "campus",
+          "title": "Exam recovery run opened",
+          "detail": "Infrastructure cascade \u00b7 80 students affected.",
+          "to": null,
+          "data": {
+            "campus": {
+              "closed": [],
+              "routesDown": [],
+              "equipmentDown": [],
+              "staffDown": [],
+              "reservations": [],
+              "revision": 0,
+              "rooms": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "laterRoutes": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "equipmentReady": {},
+              "routeReady": {},
+              "commsDown": [],
+              "notificationCapacity": {
+                "600": null,
+                "630": null
+              },
+              "interventions": []
+            }
+          },
+          "elapsedMs": 1.41
+        },
+        {
+          "seq": 2,
+          "minute": 580,
+          "kind": "broadcast",
+          "agent": "campus",
+          "title": "Lab uplinks lost",
+          "detail": "Both north-campus exam labs lost their network uplinks.",
+          "to": "all",
+          "data": {
+            "incident": {
+              "title": "Lab uplinks lost",
+              "detail": "Both north-campus exam labs lost their network uplinks.",
+              "kind": "equipment",
+              "targets": [
+                "BY",
+                "VX"
+              ]
+            },
+            "campus": {
+              "closed": [],
+              "routesDown": [],
+              "equipmentDown": [
+                "BY",
+                "VX"
+              ],
+              "staffDown": [],
+              "reservations": [],
+              "revision": 1,
+              "rooms": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "laterRoutes": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "equipmentReady": {},
+              "routeReady": {},
+              "commsDown": [],
+              "notificationCapacity": {
+                "600": null,
+                "630": null
+              },
+              "interventions": []
+            }
+          },
+          "elapsedMs": 2.04
+        },
+        {
+          "seq": 3,
+          "minute": 580,
+          "kind": "memory",
+          "agent": "coordinator",
+          "title": "Short-term state updated",
+          "detail": "Lab uplinks lost is retained for later decisions in this run.",
+          "to": null,
+          "data": {
+            "kind": "short-term",
+            "entry": {
+              "title": "Lab uplinks lost",
+              "targets": [
+                "BY",
+                "VX"
+              ],
+              "revision": 1
+            }
+          },
+          "elapsedMs": 2.05
+        },
+        {
+          "seq": 4,
+          "minute": 580,
+          "kind": "message",
+          "agent": "coordinator",
+          "title": "Check the academic timetable",
+          "detail": "Request approved sections and protected exam windows.",
+          "to": "registry",
+          "data": {},
+          "elapsedMs": 2.35
+        },
+        {
+          "seq": 5,
+          "minute": 580,
+          "kind": "message",
+          "agent": "registry",
+          "title": "Academic windows issued",
+          "detail": "CS420 until 10:30",
+          "to": "coordinator",
+          "data": {
+            "windows": {
+              "CS420": 630
+            }
+          },
+          "elapsedMs": 2.36
+        },
+        {
+          "seq": 6,
+          "minute": 580,
+          "kind": "intervention",
+          "agent": "infrastructure",
+          "title": "Portable network kit commissioned",
+          "detail": "The single backup kit restores Byte Lab for the 10:30 exam window.",
+          "to": null,
+          "data": {
+            "campus": {
+              "closed": [],
+              "routesDown": [],
+              "equipmentDown": [
+                "BY",
+                "VX"
+              ],
+              "staffDown": [],
+              "reservations": [],
+              "revision": 2,
+              "rooms": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "laterRoutes": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "equipmentReady": {
+                "BY": 630
+              },
+              "routeReady": {},
+              "commsDown": [],
+              "notificationCapacity": {
+                "600": null,
+                "630": null
+              },
+              "interventions": [
+                {
+                  "agent": "infrastructure",
+                  "target": "BY",
+                  "title": "Portable network kit commissioned",
+                  "ready": 630
+                }
+              ]
+            },
+            "policy": "CC-06"
+          },
+          "elapsedMs": 2.61
+        },
+        {
+          "seq": 7,
+          "minute": 580,
+          "kind": "message",
+          "agent": "infrastructure",
+          "title": "Lab readiness reconciled",
+          "detail": "BY ready at 10:30; VX offline",
+          "to": "facilities",
+          "data": {},
+          "elapsedMs": 2.62
+        },
+        {
+          "seq": 8,
+          "minute": 580,
+          "kind": "message",
+          "agent": "mobility",
+          "title": "Transfer route status issued",
+          "detail": "South transfer operating on schedule.",
+          "to": "access",
+          "data": {},
+          "elapsedMs": 2.62
+        },
+        {
+          "seq": 9,
+          "minute": 580,
+          "kind": "message",
+          "agent": "communications",
+          "title": "Notification capacity issued",
+          "detail": "Primary student portal available.",
+          "to": "coordinator",
+          "data": {},
+          "elapsedMs": 2.62
+        },
+        {
+          "seq": 10,
+          "minute": 580,
+          "kind": "message",
+          "agent": "coordinator",
+          "title": "Request room offers",
+          "detail": "Check availability, usable equipment and capacity.",
+          "to": "facilities",
+          "data": {},
+          "elapsedMs": 3.11
+        },
+        {
+          "seq": 11,
+          "minute": 580,
+          "kind": "observation",
+          "agent": "facilities",
+          "title": "Room inventory updated",
+          "detail": "AT 160 seats, MR 140 seats, CD 70 seats, GR 60 seats, BY 48 seats, VX 32 seats, AN 40 seats, SA 96 seats, OL 40 seats, PH 55 seats",
+          "to": null,
+          "data": {
+            "rooms": [
+              {
+                "id": "AT",
+                "name": "Atlas Hall",
+                "capacity": 160,
+                "x": -8.5,
+                "z": -5.0,
+                "height": 3.7,
+                "width": 5.6,
+                "depth": 3.6,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "MR",
+                "name": "Meridian Centre",
+                "capacity": 140,
+                "x": 3.7,
+                "z": -5.3,
+                "height": 5.2,
+                "width": 5.9,
+                "depth": 3.5,
+                "equipment": "standard",
+                "floor": 2,
+                "zone": "North campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "CD",
+                "name": "Cedar Hall",
+                "capacity": 70,
+                "x": -8.4,
+                "z": 2.9,
+                "height": 2.9,
+                "width": 4.9,
+                "depth": 3.4,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "GR",
+                "name": "Grove Hall",
+                "capacity": 60,
+                "x": -1.2,
+                "z": 5.1,
+                "height": 2.6,
+                "width": 4.6,
+                "depth": 3.2,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "BY",
+                "name": "Byte Lab",
+                "capacity": 48,
+                "x": 6.7,
+                "z": 1.2,
+                "height": 3.4,
+                "width": 4.5,
+                "depth": 3.6,
+                "equipment": "computer",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": false,
+                "reservedAt": []
+              },
+              {
+                "id": "VX",
+                "name": "Vector Lab",
+                "capacity": 32,
+                "x": 7.4,
+                "z": 6.1,
+                "height": 2.4,
+                "width": 4.1,
+                "depth": 3.1,
+                "equipment": "computer",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": false,
+                "reservedAt": []
+              },
+              {
+                "id": "AN",
+                "name": "Annex Theatre",
+                "capacity": 40,
+                "x": -2.7,
+                "z": -4.9,
+                "height": 2.5,
+                "width": 3.4,
+                "depth": 3.1,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "North campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "SA",
+                "name": "South Atrium",
+                "capacity": 96,
+                "x": 14.1,
+                "z": -4.8,
+                "height": 4.0,
+                "width": 5.1,
+                "depth": 3.7,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "South campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "OL",
+                "name": "Orion Lab",
+                "capacity": 40,
+                "x": 13.4,
+                "z": 1.2,
+                "height": 3.1,
+                "width": 4.1,
+                "depth": 3.6,
+                "equipment": "computer",
+                "floor": 0,
+                "zone": "South campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              },
+              {
+                "id": "PH",
+                "name": "Pavilion Hall",
+                "capacity": 55,
+                "x": 14.2,
+                "z": 6.0,
+                "height": 2.8,
+                "width": 4.3,
+                "depth": 3.2,
+                "equipment": "standard",
+                "floor": 0,
+                "zone": "South campus",
+                "equipmentWorking": true,
+                "reservedAt": []
+              }
+            ]
+          },
+          "elapsedMs": 3.23
+        },
+        {
+          "seq": 12,
+          "minute": 580,
+          "kind": "message",
+          "agent": "facilities",
+          "title": "Room offers returned",
+          "detail": "AT 160 seats, MR 140 seats, CD 70 seats, GR 60 seats, BY 48 seats, VX 32 seats, AN 40 seats, SA 96 seats, OL 40 seats, PH 55 seats",
+          "to": "coordinator",
+          "data": {},
+          "elapsedMs": 3.23
+        },
+        {
+          "seq": 13,
+          "minute": 580,
+          "kind": "message",
+          "agent": "coordinator",
+          "title": "Request staffing coverage",
+          "detail": "Check available invigilators against simultaneous sittings.",
+          "to": "staffing",
+          "data": {},
+          "elapsedMs": 3.23
+        },
+        {
+          "seq": 14,
+          "minute": 580,
+          "kind": "observation",
+          "agent": "staffing",
+          "title": "Staff pool updated",
+          "detail": "6 invigilators available. Each started block of 40 students needs one.",
+          "to": null,
+          "data": {
+            "staff": [
+              "I01",
+              "I02",
+              "I03",
+              "I04",
+              "I05",
+              "I06"
+            ]
+          },
+          "elapsedMs": 3.24
+        },
+        {
+          "seq": 15,
+          "minute": 580,
+          "kind": "message",
+          "agent": "staffing",
+          "title": "Staffing capacity returned",
+          "detail": "6 invigilators available. Each started block of 40 students needs one.",
+          "to": "coordinator",
+          "data": {},
+          "elapsedMs": 3.24
+        },
+        {
+          "seq": 16,
+          "minute": 580,
+          "kind": "memory",
+          "agent": "coordinator",
+          "title": "Planning from current incident state",
+          "detail": "Candidate generation uses the stored closures and availability for this revision.",
+          "to": null,
+          "data": {
+            "kind": "short-term-read",
+            "entries": {
+              "equipment": {
+                "title": "Lab uplinks lost",
+                "targets": [
+                  "BY",
+                  "VX"
+                ],
+                "revision": 1
+              }
+            }
+          },
+          "elapsedMs": 3.62
+        },
+        {
+          "seq": 17,
+          "minute": 580,
+          "kind": "branch",
+          "agent": "coordinator",
+          "title": "Explore direct branch",
+          "detail": "46/80 seated \u00b7 0 student-min delay \u00b7 1 violations \u00b7 34/80 seated \u00b7 0 student-min delay \u00b7 0 violations",
+          "to": null,
+          "data": {
+            "family": "Direct",
+            "children": [
+              {
+                "plan": "CS420 \u2192 Byte Lab, 46 seats, 10:00, 2 staff",
+                "assessment": {
+                  "issues": [
+                    "Byte Lab lacks working equipment for CS420. [CC-01]"
+                  ],
+                  "seated": 46,
+                  "total": 80,
+                  "delay": 0,
+                  "moves": 0,
+                  "valid": false,
+                  "status": "Rejected"
+                }
+              },
+              {
+                "plan": "CS420 \u2192 Orion Lab, 34 seats, 10:00, 1 staff",
+                "assessment": {
+                  "issues": [],
+                  "seated": 34,
+                  "total": 80,
+                  "delay": 0,
+                  "moves": 1,
+                  "valid": true,
+                  "status": "Partial"
+                }
+              }
+            ]
+          },
+          "elapsedMs": 3.71
+        },
+        {
+          "seq": 18,
+          "minute": 580,
+          "kind": "branch",
+          "agent": "coordinator",
+          "title": "Explore split branch",
+          "detail": "80/80 seated \u00b7 0 student-min delay \u00b7 1 violations",
+          "to": null,
+          "data": {
+            "family": "Split",
+            "children": [
+              {
+                "plan": "CS420 \u2192 Byte Lab, 46 seats, 10:00, 2 staff \u2022 CS420 \u2192 Orion Lab, 34 seats, 10:00, 1 staff",
+                "assessment": {
+                  "issues": [
+                    "Byte Lab lacks working equipment for CS420. [CC-01]"
+                  ],
+                  "seated": 80,
+                  "total": 80,
+                  "delay": 0,
+                  "moves": 2,
+                  "valid": false,
+                  "status": "Rejected"
+                }
+              }
+            ]
+          },
+          "elapsedMs": 3.76
+        },
+        {
+          "seq": 19,
+          "minute": 580,
+          "kind": "branch",
+          "agent": "coordinator",
+          "title": "Explore delay branch",
+          "detail": "80/80 seated \u00b7 2400 student-min delay \u00b7 0 violations",
+          "to": null,
+          "data": {
+            "family": "Delay",
+            "children": [
+              {
+                "plan": "CS420 \u2192 Byte Lab, 46 seats, 10:30, 2 staff \u2022 CS420 \u2192 Orion Lab, 34 seats, 10:30, 1 staff",
+                "assessment": {
+                  "issues": [],
+                  "seated": 80,
+                  "total": 80,
+                  "delay": 2400,
+                  "moves": 2,
+                  "valid": true,
+                  "status": "Validated"
+                }
+              }
+            ]
+          },
+          "elapsedMs": 3.84
+        },
+        {
+          "seq": 20,
+          "minute": 580,
+          "kind": "branch",
+          "agent": "coordinator",
+          "title": "Explore hold branch",
+          "detail": "0/80 seated \u00b7 0 student-min delay \u00b7 0 violations",
+          "to": null,
+          "data": {
+            "family": "Hold",
+            "children": [
+              {
+                "plan": "Leave all affected sittings pending.",
+                "assessment": {
+                  "issues": [],
+                  "seated": 0,
+                  "total": 80,
+                  "delay": 0,
+                  "moves": 0,
+                  "valid": true,
+                  "status": "Partial"
+                }
+              }
+            ]
+          },
+          "elapsedMs": 3.86
+        },
+        {
+          "seq": 21,
+          "minute": 580,
+          "kind": "reasoning",
+          "agent": "coordinator",
+          "title": "Select strongest branch",
+          "detail": "CS420:BY/46/630/2staff + CS420:OL/34/630/1staff",
+          "to": null,
+          "data": {
+            "options": [
+              "CS420:BY/46/630/2staff + CS420:OL/34/630/1staff"
+            ],
+            "selected": 0
+          },
+          "elapsedMs": 3.87
+        },
+        {
+          "seq": 22,
+          "minute": 580,
+          "kind": "proposal",
+          "agent": "coordinator",
+          "title": "Provisional recovery proposed",
+          "detail": "CS420 \u2192 Byte Lab, 46 seats, 10:30, 2 staff \u2022 CS420 \u2192 Orion Lab, 34 seats, 10:30, 1 staff",
+          "to": null,
+          "data": {
+            "plan": [
+              {
+                "cohort": "CS420",
+                "sections": [
+                  0
+                ],
+                "room": "BY",
+                "start": 630,
+                "students": 46,
+                "staff": [
+                  "I01",
+                  "I02"
+                ]
+              },
+              {
+                "cohort": "CS420",
+                "sections": [
+                  1
+                ],
+                "room": "OL",
+                "start": 630,
+                "students": 34,
+                "staff": [
+                  "I03"
+                ]
+              }
+            ],
+            "assessment": {
+              "issues": [],
+              "seated": 80,
+              "total": 80,
+              "delay": 2400,
+              "moves": 2,
+              "valid": true,
+              "status": "Validated"
+            }
+          },
+          "elapsedMs": 3.89
+        },
+        {
+          "seq": 23,
+          "minute": 580,
+          "kind": "dispatch",
+          "agent": "communications",
+          "title": "Student notices queued",
+          "detail": "80 changed seats covered through Student portal. This is a simulated delivery.",
+          "to": null,
+          "data": {
+            "count": 80,
+            "channel": "Student portal",
+            "simulated": true,
+            "cohorts": [
+              "CS420"
+            ]
+          },
+          "elapsedMs": 5.17
+        },
+        {
+          "seq": 24,
+          "minute": 580,
+          "kind": "finish",
+          "agent": "campus",
+          "title": "Validated \u00b7 run ended",
+          "detail": "80 of 80 students seated. 0 require follow-up.",
+          "to": null,
+          "data": {
+            "plan": [
+              {
+                "cohort": "CS420",
+                "sections": [
+                  0
+                ],
+                "room": "BY",
+                "start": 630,
+                "students": 46,
+                "staff": [
+                  "I01",
+                  "I02"
+                ]
+              },
+              {
+                "cohort": "CS420",
+                "sections": [
+                  1
+                ],
+                "room": "OL",
+                "start": 630,
+                "students": 34,
+                "staff": [
+                  "I03"
+                ]
+              }
+            ],
+            "assessment": {
+              "issues": [],
+              "seated": 80,
+              "total": 80,
+              "delay": 2400,
+              "moves": 2,
+              "valid": true,
+              "status": "Validated"
+            },
+            "campus": {
+              "closed": [],
+              "routesDown": [],
+              "equipmentDown": [
+                "BY",
+                "VX"
+              ],
+              "staffDown": [],
+              "reservations": [],
+              "revision": 2,
+              "rooms": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "laterRoutes": {
+                "AT": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AT"
+                  ]
+                },
+                "MR": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "MR"
+                  ]
+                },
+                "CD": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "west",
+                    "CD"
+                  ]
+                },
+                "GR": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "GR"
+                  ]
+                },
+                "BY": {
+                  "minutes": 5,
+                  "path": [
+                    "gate",
+                    "east",
+                    "BY"
+                  ]
+                },
+                "VX": {
+                  "minutes": 7,
+                  "path": [
+                    "gate",
+                    "east",
+                    "VX"
+                  ]
+                },
+                "AN": {
+                  "minutes": 6,
+                  "path": [
+                    "gate",
+                    "west",
+                    "AN"
+                  ]
+                },
+                "SA": {
+                  "minutes": 10,
+                  "path": [
+                    "gate",
+                    "south",
+                    "SA"
+                  ]
+                },
+                "OL": {
+                  "minutes": 8,
+                  "path": [
+                    "gate",
+                    "south",
+                    "OL"
+                  ]
+                },
+                "PH": {
+                  "minutes": 9,
+                  "path": [
+                    "gate",
+                    "south",
+                    "PH"
+                  ]
+                }
+              },
+              "equipmentReady": {
+                "BY": 630
+              },
+              "routeReady": {},
+              "commsDown": [],
+              "notificationCapacity": {
+                "600": null,
+                "630": null
+              },
+              "interventions": [
+                {
+                  "agent": "infrastructure",
+                  "target": "BY",
+                  "title": "Portable network kit commissioned",
+                  "ready": 630
+                }
+              ]
+            },
+            "stop": "validator accepted proposal"
+          },
+          "elapsedMs": 5.51
+        }
+      ],
+      "campus": {
+        "closed": [],
+        "routesDown": [],
+        "equipmentDown": [
+          "BY",
+          "VX"
+        ],
+        "staffDown": [],
+        "reservations": [],
+        "revision": 2,
+        "rooms": {
+          "AT": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "west",
+              "AT"
+            ]
+          },
+          "MR": {
+            "minutes": 7,
+            "path": [
+              "gate",
+              "east",
+              "MR"
+            ]
+          },
+          "CD": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "west",
+              "CD"
+            ]
+          },
+          "GR": {
+            "minutes": 6,
+            "path": [
+              "gate",
+              "west",
+              "GR"
+            ]
+          },
+          "BY": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "east",
+              "BY"
+            ]
+          },
+          "VX": {
+            "minutes": 7,
+            "path": [
+              "gate",
+              "east",
+              "VX"
+            ]
+          },
+          "AN": {
+            "minutes": 6,
+            "path": [
+              "gate",
+              "west",
+              "AN"
+            ]
+          },
+          "SA": {
+            "minutes": 10,
+            "path": [
+              "gate",
+              "south",
+              "SA"
+            ]
+          },
+          "OL": {
+            "minutes": 8,
+            "path": [
+              "gate",
+              "south",
+              "OL"
+            ]
+          },
+          "PH": {
+            "minutes": 9,
+            "path": [
+              "gate",
+              "south",
+              "PH"
+            ]
+          }
+        },
+        "laterRoutes": {
+          "AT": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "west",
+              "AT"
+            ]
+          },
+          "MR": {
+            "minutes": 7,
+            "path": [
+              "gate",
+              "east",
+              "MR"
+            ]
+          },
+          "CD": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "west",
+              "CD"
+            ]
+          },
+          "GR": {
+            "minutes": 6,
+            "path": [
+              "gate",
+              "west",
+              "GR"
+            ]
+          },
+          "BY": {
+            "minutes": 5,
+            "path": [
+              "gate",
+              "east",
+              "BY"
+            ]
+          },
+          "VX": {
+            "minutes": 7,
+            "path": [
+              "gate",
+              "east",
+              "VX"
+            ]
+          },
+          "AN": {
+            "minutes": 6,
+            "path": [
+              "gate",
+              "west",
+              "AN"
+            ]
+          },
+          "SA": {
+            "minutes": 10,
+            "path": [
+              "gate",
+              "south",
+              "SA"
+            ]
+          },
+          "OL": {
+            "minutes": 8,
+            "path": [
+              "gate",
+              "south",
+              "OL"
+            ]
+          },
+          "PH": {
+            "minutes": 9,
+            "path": [
+              "gate",
+              "south",
+              "PH"
+            ]
+          }
+        },
+        "equipmentReady": {
+          "BY": 630
+        },
+        "routeReady": {},
+        "commsDown": [],
+        "notificationCapacity": {
+          "600": null,
+          "630": null
+        },
+        "interventions": [
+          {
+            "agent": "infrastructure",
+            "target": "BY",
+            "title": "Portable network kit commissioned",
+            "ready": 630
+          }
+        ]
+      },
+      "plan": [
+        {
+          "cohort": "CS420",
+          "sections": [
+            0
+          ],
+          "room": "BY",
+          "start": 630,
+          "students": 46,
+          "staff": [
+            "I01",
+            "I02"
+          ]
+        },
+        {
+          "cohort": "CS420",
+          "sections": [
+            1
+          ],
+          "room": "OL",
+          "start": 630,
+          "students": 34,
+          "staff": [
+            "I03"
+          ]
+        }
+      ],
+      "decisionKey": [
+        [
+          "CS420",
+          [
+            0
+          ],
+          "BY",
+          630
+        ],
+        [
+          "CS420",
+          [
+            1
+          ],
+          "OL",
+          630
+        ]
+      ],
+      "policies": [],
+      "retrieved": [],
+      "pendingStudents": 0,
+      "interventions": [
+        {
+          "agent": "infrastructure",
+          "target": "BY",
+          "title": "Portable network kit commissioned",
+          "ready": 630
+        }
+      ],
+      "dispatch": {
+        "count": 80,
+        "channel": "Student portal",
+        "simulated": true,
+        "cohorts": [
+          "CS420"
+        ]
+      },
+      "support": true
+    }
+  }
+}

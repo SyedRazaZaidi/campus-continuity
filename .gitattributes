@@ -1,0 +1,11 @@
+* text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+*.png binary
+*.webp binary
+*.mp4 binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+web/dist/** -text -diff linguist-generated=true
+evidence/*.csv text eol=crlf

@@ -1,0 +1,1404 @@
+{
+  "id": "cf886998658f",
+  "created": "2026-12-14T15:17:48.533556+00:00",
+  "scenario": "hall-closure",
+  "method": "reflect",
+  "engine": "model",
+  "model": "campus-qwen",
+  "seed": 31,
+  "staged": false,
+  "assessment": {
+    "issues": [],
+    "seated": 120,
+    "total": 120,
+    "delay": 0,
+    "moves": 3,
+    "valid": true,
+    "status": "Validated"
+  },
+  "beforeReview": {
+    "issues": [],
+    "seated": 120,
+    "total": 120,
+    "delay": 0,
+    "moves": 3,
+    "valid": true,
+    "status": "Validated"
+  },
+  "metrics": {
+    "steps": 3,
+    "modelCalls": 3,
+    "inputTokens": 647,
+    "outputTokens": 6,
+    "invalidReplies": 0,
+    "revisions": 0,
+    "toolCalls": 1,
+    "runtimeMs": 8468.4,
+    "messages": 9,
+    "broadcasts": 2
+  },
+  "optimal": true,
+  "reference": {
+    "issues": [],
+    "seated": 120,
+    "total": 120,
+    "delay": 0,
+    "moves": 3,
+    "valid": true,
+    "status": "Validated"
+  },
+  "events": [
+    {
+      "seq": 1,
+      "minute": 580,
+      "kind": "start",
+      "agent": "campus",
+      "title": "Exam recovery run opened",
+      "detail": "Hall closure \u00b7 120 students affected.",
+      "to": null,
+      "data": {
+        "campus": {
+          "closed": [],
+          "routesDown": [],
+          "equipmentDown": [],
+          "staffDown": [],
+          "reservations": [],
+          "revision": 0,
+          "rooms": {
+            "AT": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "AT"
+              ]
+            },
+            "MR": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "MR"
+              ]
+            },
+            "CD": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "CD"
+              ]
+            },
+            "GR": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "GR"
+              ]
+            },
+            "BY": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "east",
+                "BY"
+              ]
+            },
+            "VX": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "VX"
+              ]
+            },
+            "AN": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "AN"
+              ]
+            }
+          },
+          "laterRoutes": {
+            "AT": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "AT"
+              ]
+            },
+            "MR": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "MR"
+              ]
+            },
+            "CD": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "CD"
+              ]
+            },
+            "GR": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "GR"
+              ]
+            },
+            "BY": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "east",
+                "BY"
+              ]
+            },
+            "VX": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "VX"
+              ]
+            },
+            "AN": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "AN"
+              ]
+            }
+          },
+          "equipmentReady": {},
+          "routeReady": {},
+          "commsDown": [],
+          "notificationCapacity": {
+            "600": null,
+            "630": null
+          },
+          "interventions": []
+        }
+      },
+      "elapsedMs": 2.88
+    },
+    {
+      "seq": 2,
+      "minute": 580,
+      "kind": "broadcast",
+      "agent": "campus",
+      "title": "Atlas Hall closed",
+      "detail": "Water ingress has put the primary examination hall out of service.",
+      "to": "all",
+      "data": {
+        "incident": {
+          "title": "Atlas Hall closed",
+          "detail": "Water ingress has put the primary examination hall out of service.",
+          "kind": "closure",
+          "targets": [
+            "AT"
+          ]
+        },
+        "campus": {
+          "closed": [
+            "AT"
+          ],
+          "routesDown": [],
+          "equipmentDown": [],
+          "staffDown": [],
+          "reservations": [],
+          "revision": 1,
+          "rooms": {
+            "AT": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "AT"
+              ]
+            },
+            "MR": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "MR"
+              ]
+            },
+            "CD": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "CD"
+              ]
+            },
+            "GR": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "GR"
+              ]
+            },
+            "BY": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "east",
+                "BY"
+              ]
+            },
+            "VX": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "VX"
+              ]
+            },
+            "AN": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "AN"
+              ]
+            }
+          },
+          "laterRoutes": {
+            "AT": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "AT"
+              ]
+            },
+            "MR": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "MR"
+              ]
+            },
+            "CD": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "CD"
+              ]
+            },
+            "GR": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "GR"
+              ]
+            },
+            "BY": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "east",
+                "BY"
+              ]
+            },
+            "VX": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "VX"
+              ]
+            },
+            "AN": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "AN"
+              ]
+            }
+          },
+          "equipmentReady": {},
+          "routeReady": {},
+          "commsDown": [],
+          "notificationCapacity": {
+            "600": null,
+            "630": null
+          },
+          "interventions": []
+        }
+      },
+      "elapsedMs": 3.01
+    },
+    {
+      "seq": 3,
+      "minute": 580,
+      "kind": "memory",
+      "agent": "coordinator",
+      "title": "Short-term state updated",
+      "detail": "Atlas Hall closed is retained for later decisions in this run.",
+      "to": null,
+      "data": {
+        "kind": "short-term",
+        "entry": {
+          "title": "Atlas Hall closed",
+          "targets": [
+            "AT"
+          ],
+          "revision": 1
+        }
+      },
+      "elapsedMs": 3.01
+    },
+    {
+      "seq": 4,
+      "minute": 580,
+      "kind": "broadcast",
+      "agent": "campus",
+      "title": "Meridian lift offline",
+      "detail": "The only step-free route to the second-floor exam space is unavailable.",
+      "to": "all",
+      "data": {
+        "incident": {
+          "title": "Meridian lift offline",
+          "detail": "The only step-free route to the second-floor exam space is unavailable.",
+          "kind": "route",
+          "targets": [
+            "meridian-lift"
+          ]
+        },
+        "campus": {
+          "closed": [
+            "AT"
+          ],
+          "routesDown": [
+            "meridian-lift"
+          ],
+          "equipmentDown": [],
+          "staffDown": [],
+          "reservations": [],
+          "revision": 2,
+          "rooms": {
+            "AT": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "AT"
+              ]
+            },
+            "MR": null,
+            "CD": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "CD"
+              ]
+            },
+            "GR": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "GR"
+              ]
+            },
+            "BY": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "east",
+                "BY"
+              ]
+            },
+            "VX": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "VX"
+              ]
+            },
+            "AN": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "AN"
+              ]
+            }
+          },
+          "laterRoutes": {
+            "AT": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "AT"
+              ]
+            },
+            "MR": null,
+            "CD": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "CD"
+              ]
+            },
+            "GR": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "GR"
+              ]
+            },
+            "BY": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "east",
+                "BY"
+              ]
+            },
+            "VX": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "VX"
+              ]
+            },
+            "AN": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "AN"
+              ]
+            }
+          },
+          "equipmentReady": {},
+          "routeReady": {},
+          "commsDown": [],
+          "notificationCapacity": {
+            "600": null,
+            "630": null
+          },
+          "interventions": []
+        }
+      },
+      "elapsedMs": 3.2
+    },
+    {
+      "seq": 5,
+      "minute": 580,
+      "kind": "memory",
+      "agent": "coordinator",
+      "title": "Short-term state updated",
+      "detail": "Meridian lift offline is retained for later decisions in this run.",
+      "to": null,
+      "data": {
+        "kind": "short-term",
+        "entry": {
+          "title": "Meridian lift offline",
+          "targets": [
+            "meridian-lift"
+          ],
+          "revision": 2
+        }
+      },
+      "elapsedMs": 3.21
+    },
+    {
+      "seq": 6,
+      "minute": 580,
+      "kind": "message",
+      "agent": "coordinator",
+      "title": "Check the academic timetable",
+      "detail": "Request approved sections and protected exam windows.",
+      "to": "registry",
+      "data": {},
+      "elapsedMs": 3.65
+    },
+    {
+      "seq": 7,
+      "minute": 580,
+      "kind": "message",
+      "agent": "registry",
+      "title": "Academic windows issued",
+      "detail": "EC204 until 10:30",
+      "to": "coordinator",
+      "data": {
+        "windows": {
+          "EC204": 630
+        }
+      },
+      "elapsedMs": 3.67
+    },
+    {
+      "seq": 8,
+      "minute": 580,
+      "kind": "message",
+      "agent": "coordinator",
+      "title": "Request room offers",
+      "detail": "Check availability, usable equipment and capacity.",
+      "to": "facilities",
+      "data": {},
+      "elapsedMs": 3.91
+    },
+    {
+      "seq": 9,
+      "minute": 580,
+      "kind": "observation",
+      "agent": "facilities",
+      "title": "Room inventory updated",
+      "detail": "MR 140 seats, CD 70 seats, GR 60 seats, BY 48 seats, VX 32 seats, AN 40 seats",
+      "to": null,
+      "data": {
+        "rooms": [
+          {
+            "id": "MR",
+            "name": "Meridian Centre",
+            "capacity": 140,
+            "x": 3.7,
+            "z": -5.3,
+            "height": 5.2,
+            "width": 5.9,
+            "depth": 3.5,
+            "equipment": "standard",
+            "floor": 2,
+            "zone": "North campus",
+            "equipmentWorking": true,
+            "reservedAt": []
+          },
+          {
+            "id": "CD",
+            "name": "Cedar Hall",
+            "capacity": 70,
+            "x": -8.4,
+            "z": 2.9,
+            "height": 2.9,
+            "width": 4.9,
+            "depth": 3.4,
+            "equipment": "standard",
+            "floor": 0,
+            "zone": "North campus",
+            "equipmentWorking": true,
+            "reservedAt": []
+          },
+          {
+            "id": "GR",
+            "name": "Grove Hall",
+            "capacity": 60,
+            "x": -1.2,
+            "z": 5.1,
+            "height": 2.6,
+            "width": 4.6,
+            "depth": 3.2,
+            "equipment": "standard",
+            "floor": 0,
+            "zone": "North campus",
+            "equipmentWorking": true,
+            "reservedAt": []
+          },
+          {
+            "id": "BY",
+            "name": "Byte Lab",
+            "capacity": 48,
+            "x": 6.7,
+            "z": 1.2,
+            "height": 3.4,
+            "width": 4.5,
+            "depth": 3.6,
+            "equipment": "computer",
+            "floor": 0,
+            "zone": "North campus",
+            "equipmentWorking": true,
+            "reservedAt": []
+          },
+          {
+            "id": "VX",
+            "name": "Vector Lab",
+            "capacity": 32,
+            "x": 7.4,
+            "z": 6.1,
+            "height": 2.4,
+            "width": 4.1,
+            "depth": 3.1,
+            "equipment": "computer",
+            "floor": 0,
+            "zone": "North campus",
+            "equipmentWorking": true,
+            "reservedAt": []
+          },
+          {
+            "id": "AN",
+            "name": "Annex Theatre",
+            "capacity": 40,
+            "x": -2.7,
+            "z": -4.9,
+            "height": 2.5,
+            "width": 3.4,
+            "depth": 3.1,
+            "equipment": "standard",
+            "floor": 0,
+            "zone": "North campus",
+            "equipmentWorking": true,
+            "reservedAt": []
+          }
+        ]
+      },
+      "elapsedMs": 3.96
+    },
+    {
+      "seq": 10,
+      "minute": 580,
+      "kind": "message",
+      "agent": "facilities",
+      "title": "Room offers returned",
+      "detail": "MR 140 seats, CD 70 seats, GR 60 seats, BY 48 seats, VX 32 seats, AN 40 seats",
+      "to": "coordinator",
+      "data": {},
+      "elapsedMs": 3.96
+    },
+    {
+      "seq": 11,
+      "minute": 580,
+      "kind": "message",
+      "agent": "coordinator",
+      "title": "Request staffing coverage",
+      "detail": "Check available invigilators against simultaneous sittings.",
+      "to": "staffing",
+      "data": {},
+      "elapsedMs": 3.96
+    },
+    {
+      "seq": 12,
+      "minute": 580,
+      "kind": "observation",
+      "agent": "staffing",
+      "title": "Staff pool updated",
+      "detail": "6 invigilators available. Each started block of 40 students needs one.",
+      "to": null,
+      "data": {
+        "staff": [
+          "I01",
+          "I02",
+          "I03",
+          "I04",
+          "I05",
+          "I06"
+        ]
+      },
+      "elapsedMs": 3.97
+    },
+    {
+      "seq": 13,
+      "minute": 580,
+      "kind": "message",
+      "agent": "staffing",
+      "title": "Staffing capacity returned",
+      "detail": "6 invigilators available. Each started block of 40 students needs one.",
+      "to": "coordinator",
+      "data": {},
+      "elapsedMs": 3.97
+    },
+    {
+      "seq": 14,
+      "minute": 580,
+      "kind": "memory",
+      "agent": "coordinator",
+      "title": "Planning from current incident state",
+      "detail": "Candidate generation uses the stored closures and availability for this revision.",
+      "to": null,
+      "data": {
+        "kind": "short-term-read",
+        "entries": {
+          "closure": {
+            "title": "Atlas Hall closed",
+            "targets": [
+              "AT"
+            ],
+            "revision": 1
+          },
+          "route": {
+            "title": "Meridian lift offline",
+            "targets": [
+              "meridian-lift"
+            ],
+            "revision": 2
+          }
+        }
+      },
+      "elapsedMs": 4.78
+    },
+    {
+      "seq": 15,
+      "minute": 580,
+      "kind": "reasoning",
+      "agent": "coordinator",
+      "title": "Choose next ReAct action",
+      "detail": "Check staffed capacity",
+      "to": null,
+      "data": {
+        "options": [
+          "List room offers",
+          "Check step-free routes",
+          "Check staffed capacity",
+          "Retrieve campus policies"
+        ],
+        "returned": "3",
+        "selected": 2
+      },
+      "elapsedMs": 664.51
+    },
+    {
+      "seq": 16,
+      "minute": 580,
+      "kind": "action",
+      "agent": "coordinator",
+      "title": "Check staffed capacity",
+      "detail": "Execute the chosen simulator tool.",
+      "to": null,
+      "data": {
+        "tool": "staff"
+      },
+      "elapsedMs": 664.53
+    },
+    {
+      "seq": 17,
+      "minute": 580,
+      "kind": "message",
+      "agent": "coordinator",
+      "title": "Request staffing coverage",
+      "detail": "Check available invigilators against simultaneous sittings.",
+      "to": "staffing",
+      "data": {},
+      "elapsedMs": 664.53
+    },
+    {
+      "seq": 18,
+      "minute": 580,
+      "kind": "observation",
+      "agent": "staffing",
+      "title": "Staff pool updated",
+      "detail": "6 invigilators available. Each started block of 40 students needs one.",
+      "to": null,
+      "data": {
+        "staff": [
+          "I01",
+          "I02",
+          "I03",
+          "I04",
+          "I05",
+          "I06"
+        ]
+      },
+      "elapsedMs": 664.54
+    },
+    {
+      "seq": 19,
+      "minute": 580,
+      "kind": "message",
+      "agent": "staffing",
+      "title": "Staffing capacity returned",
+      "detail": "6 invigilators available. Each started block of 40 students needs one.",
+      "to": "coordinator",
+      "data": {},
+      "elapsedMs": 664.55
+    },
+    {
+      "seq": 20,
+      "minute": 580,
+      "kind": "observation",
+      "agent": "coordinator",
+      "title": "ReAct observation recorded",
+      "detail": "Staff 6 available, 1 per 40 students.",
+      "to": null,
+      "data": {
+        "tool": "staff"
+      },
+      "elapsedMs": 664.55
+    },
+    {
+      "seq": 21,
+      "minute": 580,
+      "kind": "reasoning",
+      "agent": "coordinator",
+      "title": "Choose next ReAct action",
+      "detail": "Propose a recovery plan",
+      "to": null,
+      "data": {
+        "options": [
+          "List room offers",
+          "Check step-free routes",
+          "Retrieve campus policies",
+          "Propose a recovery plan"
+        ],
+        "returned": "4",
+        "selected": 3
+      },
+      "elapsedMs": 6350.27
+    },
+    {
+      "seq": 22,
+      "minute": 580,
+      "kind": "loop",
+      "agent": "coordinator",
+      "title": "ReAct tool loop ended",
+      "detail": "The coordinator elected to propose after obtaining evidence.",
+      "to": null,
+      "data": {
+        "toolsUsed": 1,
+        "toolBudget": 4
+      },
+      "elapsedMs": 6350.3
+    },
+    {
+      "seq": 23,
+      "minute": 580,
+      "kind": "reasoning",
+      "agent": "coordinator",
+      "title": "Propose recovery plan",
+      "detail": "EC204:CD/70/600/2staff + EC204:GR/50/600/2staff",
+      "to": null,
+      "data": {
+        "options": [
+          "EC204:MR/120/600/3staff",
+          "EC204:MR/70/600/2staff + EC204:CD/50/600/2staff",
+          "EC204:CD/70/600/2staff + EC204:GR/50/600/2staff",
+          "EC204:MR/120/630/3staff",
+          "EC204:CD/70/630/2staff + EC204:GR/50/630/2staff",
+          "Hold all exams (zero seated)"
+        ],
+        "returned": "3",
+        "selected": 2
+      },
+      "elapsedMs": 8456.46
+    },
+    {
+      "seq": 24,
+      "minute": 580,
+      "kind": "proposal",
+      "agent": "coordinator",
+      "title": "Provisional recovery proposed",
+      "detail": "EC204 \u2192 Cedar Hall, 70 seats, 10:00, 2 staff \u2022 EC204 \u2192 Grove Hall, 50 seats, 10:00, 2 staff",
+      "to": null,
+      "data": {
+        "plan": [
+          {
+            "cohort": "EC204",
+            "sections": [
+              0
+            ],
+            "room": "CD",
+            "start": 600,
+            "students": 70,
+            "staff": [
+              "I01",
+              "I02"
+            ]
+          },
+          {
+            "cohort": "EC204",
+            "sections": [
+              1
+            ],
+            "room": "GR",
+            "start": 600,
+            "students": 50,
+            "staff": [
+              "I03",
+              "I04"
+            ]
+          }
+        ],
+        "assessment": {
+          "issues": [],
+          "seated": 120,
+          "total": 120,
+          "delay": 0,
+          "moves": 3,
+          "valid": true,
+          "status": "Validated"
+        }
+      },
+      "elapsedMs": 8456.53
+    },
+    {
+      "seq": 25,
+      "minute": 580,
+      "kind": "retrieval",
+      "agent": "review",
+      "title": "Policy index searched",
+      "detail": "CC-03 Exam integrity \u00b7 CC-06 Service readiness",
+      "to": null,
+      "data": {
+        "query": "exam priorities room allocations capacity staff and split time",
+        "policies": [
+          {
+            "id": "CC-03",
+            "title": "Exam integrity",
+            "text": "Split only an exam with authorized sections, and keep all seated sections of that exam at the same start time."
+          },
+          {
+            "id": "CC-06",
+            "title": "Service readiness",
+            "text": "A restored lab or accessible transfer route may be used only at or after its confirmed readiness time. Each exercise has one portable laboratory network kit and one reserve shuttle."
+          }
+        ]
+      },
+      "elapsedMs": 8466.64
+    },
+    {
+      "seq": 26,
+      "minute": 580,
+      "kind": "reflection",
+      "agent": "review",
+      "title": "Review of the provisional plan",
+      "detail": "The current proposal meets the constraints and available alternatives do not improve its objective.",
+      "to": null,
+      "data": {
+        "assessment": {
+          "issues": [],
+          "seated": 120,
+          "total": 120,
+          "delay": 0,
+          "moves": 3,
+          "valid": true,
+          "status": "Validated"
+        },
+        "policies": [
+          "CC-03",
+          "CC-06"
+        ]
+      },
+      "elapsedMs": 8466.7
+    },
+    {
+      "seq": 27,
+      "minute": 580,
+      "kind": "message",
+      "agent": "review",
+      "title": "Review complete",
+      "detail": "The current proposal meets the constraints and available alternatives do not improve its objective.",
+      "to": "coordinator",
+      "data": {},
+      "elapsedMs": 8466.71
+    },
+    {
+      "seq": 28,
+      "minute": 580,
+      "kind": "memory",
+      "agent": "coordinator",
+      "title": "Recorded an episodic lesson",
+      "detail": "A Meridian lift outage removed the only verified step-free route. Request a current route audit before ranking rooms for any step-free cohort.",
+      "to": null,
+      "data": {
+        "kind": "episodic-write"
+      },
+      "elapsedMs": 8467.88
+    },
+    {
+      "seq": 29,
+      "minute": 580,
+      "kind": "dispatch",
+      "agent": "communications",
+      "title": "Student notices queued",
+      "detail": "120 changed seats covered through Student portal. This is a simulated delivery.",
+      "to": null,
+      "data": {
+        "count": 120,
+        "channel": "Student portal",
+        "simulated": true,
+        "cohorts": [
+          "EC204"
+        ]
+      },
+      "elapsedMs": 8467.93
+    },
+    {
+      "seq": 30,
+      "minute": 580,
+      "kind": "finish",
+      "agent": "campus",
+      "title": "Validated \u00b7 run ended",
+      "detail": "120 of 120 students seated. 0 require follow-up.",
+      "to": null,
+      "data": {
+        "plan": [
+          {
+            "cohort": "EC204",
+            "sections": [
+              0
+            ],
+            "room": "CD",
+            "start": 600,
+            "students": 70,
+            "staff": [
+              "I01",
+              "I02"
+            ]
+          },
+          {
+            "cohort": "EC204",
+            "sections": [
+              1
+            ],
+            "room": "GR",
+            "start": 600,
+            "students": 50,
+            "staff": [
+              "I03",
+              "I04"
+            ]
+          }
+        ],
+        "assessment": {
+          "issues": [],
+          "seated": 120,
+          "total": 120,
+          "delay": 0,
+          "moves": 3,
+          "valid": true,
+          "status": "Validated"
+        },
+        "campus": {
+          "closed": [
+            "AT"
+          ],
+          "routesDown": [
+            "meridian-lift"
+          ],
+          "equipmentDown": [],
+          "staffDown": [],
+          "reservations": [],
+          "revision": 2,
+          "rooms": {
+            "AT": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "AT"
+              ]
+            },
+            "MR": null,
+            "CD": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "CD"
+              ]
+            },
+            "GR": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "GR"
+              ]
+            },
+            "BY": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "east",
+                "BY"
+              ]
+            },
+            "VX": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "VX"
+              ]
+            },
+            "AN": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "AN"
+              ]
+            }
+          },
+          "laterRoutes": {
+            "AT": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "AT"
+              ]
+            },
+            "MR": null,
+            "CD": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "west",
+                "CD"
+              ]
+            },
+            "GR": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "GR"
+              ]
+            },
+            "BY": {
+              "minutes": 5,
+              "path": [
+                "gate",
+                "east",
+                "BY"
+              ]
+            },
+            "VX": {
+              "minutes": 7,
+              "path": [
+                "gate",
+                "east",
+                "VX"
+              ]
+            },
+            "AN": {
+              "minutes": 6,
+              "path": [
+                "gate",
+                "west",
+                "AN"
+              ]
+            }
+          },
+          "equipmentReady": {},
+          "routeReady": {},
+          "commsDown": [],
+          "notificationCapacity": {
+            "600": null,
+            "630": null
+          },
+          "interventions": []
+        },
+        "stop": "validator accepted proposal"
+      },
+      "elapsedMs": 8468.17
+    }
+  ],
+  "campus": {
+    "closed": [
+      "AT"
+    ],
+    "routesDown": [
+      "meridian-lift"
+    ],
+    "equipmentDown": [],
+    "staffDown": [],
+    "reservations": [],
+    "revision": 2,
+    "rooms": {
+      "AT": {
+        "minutes": 5,
+        "path": [
+          "gate",
+          "west",
+          "AT"
+        ]
+      },
+      "MR": null,
+      "CD": {
+        "minutes": 5,
+        "path": [
+          "gate",
+          "west",
+          "CD"
+        ]
+      },
+      "GR": {
+        "minutes": 6,
+        "path": [
+          "gate",
+          "west",
+          "GR"
+        ]
+      },
+      "BY": {
+        "minutes": 5,
+        "path": [
+          "gate",
+          "east",
+          "BY"
+        ]
+      },
+      "VX": {
+        "minutes": 7,
+        "path": [
+          "gate",
+          "east",
+          "VX"
+        ]
+      },
+      "AN": {
+        "minutes": 6,
+        "path": [
+          "gate",
+          "west",
+          "AN"
+        ]
+      }
+    },
+    "laterRoutes": {
+      "AT": {
+        "minutes": 5,
+        "path": [
+          "gate",
+          "west",
+          "AT"
+        ]
+      },
+      "MR": null,
+      "CD": {
+        "minutes": 5,
+        "path": [
+          "gate",
+          "west",
+          "CD"
+        ]
+      },
+      "GR": {
+        "minutes": 6,
+        "path": [
+          "gate",
+          "west",
+          "GR"
+        ]
+      },
+      "BY": {
+        "minutes": 5,
+        "path": [
+          "gate",
+          "east",
+          "BY"
+        ]
+      },
+      "VX": {
+        "minutes": 7,
+        "path": [
+          "gate",
+          "east",
+          "VX"
+        ]
+      },
+      "AN": {
+        "minutes": 6,
+        "path": [
+          "gate",
+          "west",
+          "AN"
+        ]
+      }
+    },
+    "equipmentReady": {},
+    "routeReady": {},
+    "commsDown": [],
+    "notificationCapacity": {
+      "600": null,
+      "630": null
+    },
+    "interventions": []
+  },
+  "plan": [
+    {
+      "cohort": "EC204",
+      "sections": [
+        0
+      ],
+      "room": "CD",
+      "start": 600,
+      "students": 70,
+      "staff": [
+        "I01",
+        "I02"
+      ]
+    },
+    {
+      "cohort": "EC204",
+      "sections": [
+        1
+      ],
+      "room": "GR",
+      "start": 600,
+      "students": 50,
+      "staff": [
+        "I03",
+        "I04"
+      ]
+    }
+  ],
+  "decisionKey": [
+    [
+      "EC204",
+      [
+        0
+      ],
+      "CD",
+      600
+    ],
+    [
+      "EC204",
+      [
+        1
+      ],
+      "GR",
+      600
+    ]
+  ],
+  "policies": [
+    {
+      "id": "CC-03",
+      "title": "Exam integrity",
+      "text": "Split only an exam with authorized sections, and keep all seated sections of that exam at the same start time."
+    },
+    {
+      "id": "CC-06",
+      "title": "Service readiness",
+      "text": "A restored lab or accessible transfer route may be used only at or after its confirmed readiness time. Each exercise has one portable laboratory network kit and one reserve shuttle."
+    }
+  ],
+  "retrieved": [],
+  "pendingStudents": 0,
+  "interventions": [],
+  "dispatch": {
+    "count": 120,
+    "channel": "Student portal",
+    "simulated": true,
+    "cohorts": [
+      "EC204"
+    ]
+  },
+  "support": true
+}

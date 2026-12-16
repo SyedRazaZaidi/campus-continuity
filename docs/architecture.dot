@@ -1,0 +1,46 @@
+digraph CampusContinuity {
+  graph [label="Campus Continuity  /  System architecture", labelloc=t, fontsize=22,
+         fontname="DejaVu Sans", fontcolor="#183753", bgcolor="#eff5fa", pad=.28,
+         nodesep=.33, ranksep=.47, splines=polyline];
+  node [shape=box, style="rounded,filled", color="#82a2bc", fillcolor="#ffffff",
+        fontname="DejaVu Sans", fontsize=10, margin=".13,.11", fontcolor="#193850", penwidth=1.15];
+  edge [fontname="DejaVu Sans", fontsize=8, color="#567d98", fontcolor="#31596d", arrowsize=.60];
+
+  ui [label="React operations studio\nGuided communication replay · Three.js campus · analytics", fillcolor="#cde8e8"];
+  api [label="FastAPI\ntrace stream and replay"];
+  world [label="Campus simulator\n2 zones · clock · incident state", fillcolor="#deeafb"];
+  coord [label="Exam coordinator\nLangGraph and 9 reasoning methods", fillcolor="#cde8e8"];
+  actions [label="Active interventions\nreadiness, reserve transport, alternate delivery", fillcolor="#eae4f6"];
+  facilities [label="Facilities\nroom eligibility"];
+  access [label="Accessibility\nstep-free audit"];
+  staff [label="Staffing\ncoverage"];
+  registry [label="Registry\napproved windows"];
+  infra [label="Infrastructure\nbackup uplink"];
+  mobility [label="Mobility\nshuttle"];
+  comms [label="Communications\nnotice capacity"];
+  review [label="Review\ncritique and repair", fillcolor="#f7e6e1"];
+  model [label="Local Qwen\nbounded choices"];
+  validator [label="Validator\nfeasibility + objective", fillcolor="#f7e6e1"];
+  dispatch [label="Simulated notices\nvalidated changes only", fillcolor="#cde8e8"];
+  space [label="Working memory\nobservations and revision"];
+  storage [label="SQLite\nrun archive and episodic recall"];
+  policy [label="Chroma vector store\n8 policy documents"];
+
+  ui -> api [dir=both, label=" start / trace"];
+  api -> world [label=" inject incidents"];
+  api -> coord [label=" start workflow"];
+  world -> coord [style=dashed, label=" broadcast"];
+  coord -> space [dir=both]; coord -> storage [dir=both]; coord -> model [dir=both];
+  coord -> facilities [dir=both]; coord -> access [dir=both]; coord -> staff [dir=both]; coord -> registry [dir=both];
+  coord -> infra [dir=both]; coord -> mobility [dir=both]; coord -> comms [dir=both];
+  infra -> facilities [style=dashed]; mobility -> access [style=dashed];
+  infra -> actions; mobility -> actions; comms -> actions;
+  actions -> world [constraint=false, color="#7a63a1"];
+  coord -> review [dir=both, label=" proposal / feedback", color="#946a66"];
+  review -> policy [dir=both]; review -> validator [dir=both];
+  world -> validator [style=dashed, constraint=false];
+  validator -> dispatch [label=" committed plan"]; comms -> dispatch [label=" delivery"];
+  { rank=same; model; coord; world; space; storage }
+  { rank=same; infra; facilities; mobility; access; staff; registry; comms; review }
+  { rank=same; actions; validator; policy }
+}
